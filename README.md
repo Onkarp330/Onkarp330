@@ -39,7 +39,6 @@ Version Control: Git, GitHub
 
 Email: puranikonkar919@gmail.com
 GitHub: @Onkarp330
-Website: https://onkarportfolio.online/
 
 <!---
 Onkarp330/Onkarp330 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
